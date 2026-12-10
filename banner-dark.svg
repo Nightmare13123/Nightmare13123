@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="774" height="412" viewBox="0 0 774 412">
+  <defs>
+    <linearGradient id="borderGrad" gradientUnits="userSpaceOnUse" x1="28" y1="24" x2="397.6" y2="388.5">
+      <stop offset="0%" stop-color="#e5e5e5"/>
+      <stop offset="50%" stop-color="#949494"/>
+      <stop offset="100%" stop-color="#595959"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {
+      font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace;
+      white-space: pre;
+    }
+    .ascii { font-size: 11.0px; }
+    .info { font-size: 13.5px; }
+  </style>
+  <rect x="0.5" y="0.5" width="773" height="411" rx="10" fill="#0a0a0a" stroke="#262626"/>
+  <text class="ascii" x="28" y="35.0" fill="url(#borderGrad)" xml:space="preserve">
+    <tspan x="28" dy="0">                      .::------::.                      </tspan>
+    <tspan x="28" dy="13.5">                :-=*#%%%###**###%%%#*=-.                </tspan>
+    <tspan x="28" dy="13.5">            .-+#%#*=-:.          .:-=+*#+-:             </tspan>
+    <tspan x="28" dy="13.5">          -+#%*=:                      :-===:.          </tspan>
+    <tspan x="28" dy="13.5">        -*%*=:                            .:::.         </tspan>
+    <tspan x="28" dy="13.5">      -+%*=.                                            </tspan>
+    <tspan x="28" dy="13.5">     =##=.                                              </tspan>
+    <tspan x="28" dy="13.5">   .+%*-                                                </tspan>
+    <tspan x="28" dy="13.5">  .=#*-                                           --    </tspan>
+    <tspan x="28" dy="13.5">  -*+-                                             --   </tspan>
+    <tspan x="28" dy="13.5"> :=+-                                                   </tspan>
+    <tspan x="28" dy="13.5"> :=-:                                                   </tspan>
+    <tspan x="28" dy="13.5"> :-:                                                    </tspan>
+    <tspan x="28" dy="13.5"> .:.                                                .:. </tspan>
+    <tspan x="28" dy="13.5">                                                    :-: </tspan>
+    <tspan x="28" dy="13.5">                                                   :-=: </tspan>
+    <tspan x="28" dy="13.5">                                                   -+=: </tspan>
+    <tspan x="28" dy="13.5">   --                                             -+*-  </tspan>
+    <tspan x="28" dy="13.5">    --                                           -*#=.  </tspan>
+    <tspan x="28" dy="13.5">                                                -*%+.   </tspan>
+    <tspan x="28" dy="13.5">                                              .=##=     </tspan>
+    <tspan x="28" dy="13.5">                                            .=*%+-      </tspan>
+    <tspan x="28" dy="13.5">         .:::.                            :=*%*-        </tspan>
+    <tspan x="28" dy="13.5">          .:===-:                      :=*%#+-          </tspan>
+    <tspan x="28" dy="13.5">             :-+#*+=-:.          .:-=*#%#+-.            </tspan>
+    <tspan x="28" dy="13.5">                .-=*#%%%###**###%%%#*=-:                </tspan>
+    <tspan x="28" dy="13.5">                      .::------::.                      </tspan>
+  </text>
+  <text class="ascii" x="28" y="35.0" fill="#ffffff" xml:space="preserve">
+    <tspan x="28" dy="0">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                       -                     -          </tspan>
+    <tspan x="28" dy="13.5">             =*   *    *+                   #-          </tspan>
+    <tspan x="28" dy="13.5">             #@%: -@:   @#:               =@*           </tspan>
+    <tspan x="28" dy="13.5">            :@%@@+ #@:  -@@+             *@%            </tspan>
+    <tspan x="28" dy="13.5">            *@= #@#+%%   #%@#:         -%@@=            </tspan>
+    <tspan x="28" dy="13.5">            %%   =@@%@#   @%%@=       *@%%#             </tspan>
+    <tspan x="28" dy="13.5">           =@*     #@%@+  +@+=@#    -@%-#@:             </tspan>
+    <tspan x="28" dy="13.5">           %@:      =%@@-  %%  %@= *@* =@*              </tspan>
+    <tspan x="28" dy="13.5">          :@#         *@@  -@#  +@@%-  @%               </tspan>
+    <tspan x="28" dy="13.5">          +@:          -%%  *@   :+   +@-               </tspan>
+    <tspan x="28" dy="13.5">          #=             *#  #=       #+                </tspan>
+    <tspan x="28" dy="13.5">          =               =+  +       +                 </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+    <tspan x="28" dy="13.5">                                                        </tspan>
+  </text>
+  <text class="info" x="431.6" y="137.5" xml:space="preserve">
+    <tspan x="431.6" dy="0" font-weight="700" fill="#ffffff">nightmarezdev</tspan><tspan fill="#525252">@</tspan><tspan font-weight="700" fill="#b5b5b5">github</tspan>
+    <tspan x="431.6" dy="24.0" fill="#525252">──────────────────────────────────</tspan>
+    <tspan x="431.6" dy="24.0" font-weight="700" fill="#ffffff">Studying: </tspan><tspan fill="#b5b5b5">Software Engineering</tspan>
+    <tspan x="431.6" dy="24.0" font-weight="700" fill="#ffffff">Langs:    </tspan><tspan fill="#b5b5b5">Python · Learning Go</tspan>
+    <tspan x="431.6" dy="24.0" font-weight="700" fill="#ffffff">Building: </tspan><tspan fill="#b5b5b5">Desktop &amp; Local AI Tools</tspan>
+    <tspan x="431.6" dy="24.0" font-weight="700" fill="#ffffff">Focus:    </tspan><tspan fill="#b5b5b5">Offline-first &amp; Privacy</tspan>
+  </text>
+  <rect x="431.6" y="285.5" width="22" height="12" rx="3" fill="#1f1f1f"/>
+  <rect x="459.6" y="285.5" width="22" height="12" rx="3" fill="#404040"/>
+  <rect x="487.6" y="285.5" width="22" height="12" rx="3" fill="#666666"/>
+  <rect x="515.6" y="285.5" width="22" height="12" rx="3" fill="#8c8c8c"/>
+  <rect x="543.6" y="285.5" width="22" height="12" rx="3" fill="#bfbfbf"/>
+  <rect x="571.6" y="285.5" width="22" height="12" rx="3" fill="#ffffff"/>
+</svg>
