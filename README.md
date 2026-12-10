@@ -20,4 +20,4 @@ Both projects live under **NightmareZProtocol**, my first umbrella for private, 
 
 Open to freelance projects and collaborations — reach out at [nightmarezdevmxz@gmail.com](mailto:nightmarezdevmxz@gmail.com).
 
-[Ko-fi](https://ko-fi.com/nightmarezdev) · [X](https://x.com/Nightmare84631)
+[Ko-fi](https://ko-fi.com/nightmarezdev) · [X](https://x.com/NNightmare84631)
